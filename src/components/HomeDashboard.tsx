@@ -42,8 +42,8 @@ const MODE_META: Record<
   },
   pro: {
     label: "Pro",
-    badge: "bg-purple-500/15 text-purple-400 border-purple-500/10",
-    dot: "bg-purple-500",
+    badge: "bg-[#F47B20]/15 text-[#F47B20] border-[#F47B20]/20",
+    dot: "bg-[#F47B20]",
   },
 };
 
@@ -144,15 +144,15 @@ export default function HomeDashboard({
         {/* Pro Card */}
         <button
           onClick={() => onNewSimulation("pro")}
-          className="group text-left bg-[#111727]/60 hover:bg-[#151c30] border border-slate-800/80 hover:border-purple-500/50 p-6 rounded-3xl space-y-4 transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-purple-500/40 shadow-xl"
+          className="group text-left bg-[#111727]/60 hover:bg-[#151c30] border border-slate-800/80 hover:border-[#F47B20]/50 p-6 rounded-3xl space-y-4 transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#F47B20]/40 shadow-xl"
         >
-          <div className="h-10 w-10 rounded-2xl bg-purple-500/10 text-purple-400 flex items-center justify-center group-hover:bg-purple-500 group-hover:text-slate-950 transition-all duration-300">
+          <div className="h-10 w-10 rounded-2xl bg-[#F47B20]/10 text-[#F47B20] flex items-center justify-center group-hover:bg-[#F47B20] group-hover:text-slate-950 transition-all duration-300">
             <BarChart3 size={20} />
           </div>
           <div>
-            <h3 className="font-bold text-lg text-white group-hover:text-purple-400 transition-all duration-300 flex items-center justify-between">
+            <h3 className="font-bold text-lg text-white group-hover:text-[#F47B20] transition-all duration-300 flex items-center justify-between">
               Pro
-              <span className="text-[10px] bg-purple-500/15 text-purple-400 font-mono py-0.5 px-2 rounded-full border border-purple-500/10">Complet</span>
+              <span className="text-[10px] bg-[#F47B20]/15 text-[#F47B20] font-mono py-0.5 px-2 rounded-full border border-[#F47B20]/20">Complet</span>
             </h3>
             <p className="text-xs text-slate-400 mt-1">Rentabilité stratégique globale</p>
             <p className="text-[11px] text-slate-500 mt-4 border-t border-slate-800/50 pt-3 leading-relaxed">

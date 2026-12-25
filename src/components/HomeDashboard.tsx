@@ -104,7 +104,7 @@ export default function HomeDashboard({
         {/* Quick Card */}
         <button
           onClick={() => onNewSimulation("quick")}
-          className="group text-left mg-card mg-card-tap p-6 space-y-4 focus:outline-none focus:ring-2 focus:ring-amber-500/40"
+          className="group text-left mg-card mg-card-tap mg-hover-amber p-6 space-y-4 focus:outline-none focus:ring-2 focus:ring-amber-500/40"
         >
           <div className="h-10 w-10 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center group-hover:bg-amber-500 group-hover:text-slate-950 transition-colors">
             <Zap size={20} fill="currentColor" />
@@ -124,7 +124,7 @@ export default function HomeDashboard({
         {/* Standard Card */}
         <button
           onClick={() => onNewSimulation("standard")}
-          className="group text-left mg-card mg-card-tap p-6 space-y-4 focus:outline-none focus:ring-2 focus:ring-blue-500/40"
+          className="group text-left mg-card mg-card-tap mg-hover-blue p-6 space-y-4 focus:outline-none focus:ring-2 focus:ring-blue-500/40"
         >
           <div className="h-10 w-10 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center group-hover:bg-blue-500 group-hover:text-slate-950 transition-colors">
             <Settings size={20} />
@@ -144,7 +144,7 @@ export default function HomeDashboard({
         {/* Pro Card */}
         <button
           onClick={() => onNewSimulation("pro")}
-          className="group text-left mg-card mg-card-tap p-6 space-y-4 focus:outline-none focus:ring-2 focus:ring-[#F47B20]/40"
+          className="group text-left mg-card mg-card-tap mg-hover-brand p-6 space-y-4 focus:outline-none focus:ring-2 focus:ring-[#F47B20]/40"
         >
           <div className="h-10 w-10 rounded-2xl bg-[#F47B20]/10 text-[#F47B20] flex items-center justify-center group-hover:bg-[#F47B20] group-hover:text-slate-950 transition-colors">
             <BarChart3 size={20} />

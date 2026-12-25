@@ -18,9 +18,15 @@
   transition: border-color var(--mg-duration) var(--mg-ease), background-color var(--mg-duration) var(--mg-ease);
 }
 .mg-card-tap:hover {
-  border-color: var(--mg-ring);
+  border-color: var(--mg-ring-over, var(--mg-ring));
   background: var(--mg-card-hover);
 }
+/* Accent au survol : par défaut l'anneau est orange (--mg-ring) ; une tuile peut
+   rétablir SA couleur en posant --mg-ring-over. Sert aux 3 tuiles de choix de
+   l'accueil (ambre / bleu / orange de marque). */
+.mg-hover-amber { --mg-ring-over: rgba(245, 158, 11, 0.5); }
+.mg-hover-blue  { --mg-ring-over: rgba(59, 130, 246, 0.5); }
+.mg-hover-brand { --mg-ring-over: rgba(244, 123, 32, 0.5); }
 @media (prefers-reduced-motion: reduce) {
   .mg-card-tap { transition: none; }
 }

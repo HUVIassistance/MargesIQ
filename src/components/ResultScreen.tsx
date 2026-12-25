@@ -152,13 +152,13 @@ export default function ResultScreen({
         <div className="flex gap-2">
           <button
             onClick={onEdit}
-            className="px-4 py-2 bg-slate-800 text-slate-200 border border-slate-700 hover:bg-slate-700 text-xs font-bold rounded-xl transition-all"
+            className="px-4 py-2 bg-slate-800 text-slate-200 border border-slate-700 hover:bg-slate-700 text-xs font-bold rounded-xl transition-colors"
           >
             Ajuster le formulaire
           </button>
           <button
             onClick={() => setIsPdfPreviewOpen(true)}
-            className="flex items-center gap-1.5 px-4 py-2 bg-slate-100 text-slate-900 hover:bg-white text-xs font-bold rounded-xl transition-all shadow-md cursor-pointer"
+            className="flex items-center gap-1.5 px-4 py-2 bg-slate-100 text-slate-900 hover:bg-white text-xs font-bold rounded-xl transition-colors shadow-md cursor-pointer"
           >
             <Download size={14} /> Exporter PDF / Imprimer
           </button>
@@ -172,7 +172,7 @@ export default function ResultScreen({
         <StatusHeader result={simulatedResult} />
 
         {/* Project Context info bar */}
-        <div className="bg-slate-900/60 border border-slate-800/80 p-4 rounded-2xl flex flex-wrap justify-between items-center text-xs gap-4">
+        <div className="mg-card p-4 flex flex-wrap justify-between items-center text-xs gap-4">
           <div>
             <span className="text-slate-500 font-semibold block uppercase text-[9px] tracking-wider">Projet</span>
             <span className="font-extrabold text-white">{simulation.projectName || "Mission"}</span>
@@ -272,7 +272,7 @@ export default function ResultScreen({
                   <h4 className="text-xs font-black uppercase text-slate-300 tracking-wider">
                     📓 Apprentissage Post-Projet
                   </h4>
-                  <div className="flex h-2 w-2 rounded-full bg-orange-500 animate-pulse" />
+                  <div className="flex h-2 w-2 rounded-full bg-orange-500" />
                 </div>
                 <p className="text-[10px] text-slate-500 mt-1 leading-relaxed">
                   Une fois le chantier terminé, saisissez vos coûts réels complets encourus et écarts pour enrichir l'historique décisionnel.
@@ -342,7 +342,7 @@ export default function ResultScreen({
                     <button
                       type="button"
                       onClick={handleSaveActuals}
-                      className="w-full py-2 bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold rounded-xl transition-all shadow-md"
+                      className="w-full py-2 bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold rounded-xl transition-colors shadow-md"
                     >
                       Enregistrer les données réelles
                     </button>
@@ -377,21 +377,21 @@ export default function ResultScreen({
             <div className="flex gap-2.5">
               <button
                 onClick={handlePrint}
-                className="flex items-center gap-1.5 px-4 py-2 bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold rounded-xl transition-all shadow-md cursor-pointer"
+                className="flex items-center gap-1.5 px-4 py-2 bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold rounded-xl transition-colors shadow-md cursor-pointer"
               >
                 <Printer size={14} /> Imprimer / Enregistrer PDF
               </button>
               <button
                 onClick={() => setIsPdfPreviewOpen(false)}
-                className="px-4 py-2 bg-slate-800 hover:bg-slate-705 text-slate-200 text-xs font-bold rounded-xl transition-all border border-slate-700 cursor-pointer"
+                className="px-4 py-2 bg-slate-800 hover:bg-slate-705 text-slate-200 text-xs font-bold rounded-xl transition-colors border border-slate-700 cursor-pointer"
               >
                 Fermer
               </button>
             </div>
           </div>
 
-          <div className="max-w-[800px] w-full bg-slate-900 border border-slate-800/80 p-4 rounded-2xl mb-4 text-xs text-slate-300 flex items-start gap-2.5">
-            <span className="flex h-2 w-2 rounded-full bg-orange-500 animate-pulse mt-1 shrink-0" />
+          <div className="max-w-[800px] w-full mg-card p-4 mb-4 text-xs text-slate-300 flex items-start gap-2.5">
+            <span className="flex h-2 w-2 rounded-full bg-orange-500 mt-1 shrink-0" />
             <div>
               <strong>Note d'impression :</strong> Si le clic sur le bouton "Imprimer / Enregistrer PDF" ne réagit pas, veuillez cliquer sur l'icône de double fenêtre <strong>"Open in new tab"</strong> en haut de l'éditeur pour utiliser l'applet en pleine page libre.
             </div>
@@ -411,7 +411,7 @@ function ProfitFinal({ result }: { result: SimulationResult }) {
   const positive = result.margins.realAmount >= 0;
 
   return (
-    <div className={`p-6 rounded-2xl border-2 text-center transition-all ${
+    <div className={`p-6 rounded-2xl border-2 text-center transition-colors ${
       positive ? "border-green-400/20 bg-green-400/5" : "border-red-400/20 bg-red-400/5"
     }`}>
       <p className="text-xs text-slate-400 uppercase tracking-wider mb-1 font-bold">Profit net estimé</p>
@@ -439,7 +439,7 @@ function StatusHeader({ result }: { result: SimulationResult }) {
   const cfg = STATUS_CONFIG[normalizedStatus] || STATUS_CONFIG.OK;
 
   return (
-    <div className={`p-5 rounded-2xl border ${cfg.bg} transition-all`}>
+    <div className={`p-5 rounded-2xl border ${cfg.bg} transition-colors`}>
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <div className={cfg.color}>{cfg.icon}</div>
@@ -490,7 +490,7 @@ function CustomTooltip({ text, children }: { text: string; children: React.React
 /* ========================================================================= */
 function PriceSection({ result }: { result: SimulationResult }) {
   return (
-    <div className="p-5 rounded-2xl border border-slate-800/80 bg-slate-900/30 space-y-4">
+    <div className="mg-card p-5 space-y-4">
       <p className="text-xs text-slate-400 uppercase font-black tracking-wider">Prix et Options</p>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
         
@@ -521,7 +521,7 @@ function PriceCard({ label, value, highlight, danger }: { label: string; value: 
   if (danger) cls = "text-red-500 font-bold";
 
   return (
-    <div className={`p-3 rounded-xl cursor-default transition-all duration-200 border w-full text-center ${
+    <div className={`p-3 rounded-xl cursor-default transition-colors border w-full text-center ${
       highlight
         ? "bg-orange-500/10 border-orange-500/20 hover:border-orange-500/40"
         : "bg-slate-950 border-slate-850 hover:border-slate-800"
@@ -620,7 +620,7 @@ function PriceSimulator({ result, simPrice, setSimPrice, marginRequestedPercent 
   };
 
   return (
-    <div className="p-5 rounded-2xl border border-slate-800/80 bg-slate-900/30 space-y-4">
+    <div className="mg-card p-5 space-y-4">
       <div className="flex items-center gap-2">
         <SlidersHorizontal className="h-4 w-4 text-orange-500" />
         <p className="text-xs uppercase font-black text-slate-400 tracking-wider">Simulateur de prix de vente</p>
@@ -707,13 +707,13 @@ function PriceSimulator({ result, simPrice, setSimPrice, marginRequestedPercent 
         <p className="text-[10px] text-slate-500 uppercase font-black">Structure d'allocation du prix simulé</p>
         <div className="h-6 rounded-lg overflow-hidden flex bg-slate-950 border border-slate-850">
           <div
-            className="bg-slate-700/80 flex items-center justify-center text-[9px] font-bold text-slate-300 transition-all font-mono"
+            className="bg-slate-700/80 flex items-center justify-center text-[9px] font-bold text-slate-300 transition-colors font-mono"
             style={{ width: `${Math.min(100, Math.max(0, costPct))}%` }}
           >
             {costPct > 25 && `Coûts ${costPct.toFixed(0)}%`}
           </div>
           <div
-            className={`flex items-center justify-center text-[9px] font-bold transition-all font-mono ${
+            className={`flex items-center justify-center text-[9px] font-bold transition-colors font-mono ${
               profitPositive ? "bg-green-500/20 text-green-400" : "bg-red-500/20 text-red-400"
             }`}
             style={{ width: `${Math.min(100, Math.max(0, profitPct))}%` }}
@@ -753,7 +753,7 @@ function CostsBreakdown({ result }: { result: SimulationResult }) {
   const max = Math.max(...COST_ITEMS.map((c) => result.cr[c.key] as number), 1);
 
   return (
-    <div className="p-5 rounded-2xl border border-slate-800/80 bg-slate-900/30">
+    <div className="mg-card p-5">
       <div className="flex justify-between items-baseline mb-4 border-b border-slate-950 pb-3">
         <p className="text-xs text-slate-400 uppercase font-black tracking-wider">Répartition Coûts Complet de Rétablissement (CR)</p>
         <p className="text-base font-extrabold text-white font-mono">{fmtPrice(result.cr.total)}</p>
@@ -771,7 +771,7 @@ function CostsBreakdown({ result }: { result: SimulationResult }) {
               </div>
               <div className="h-2 rounded-full bg-slate-950 overflow-hidden border border-slate-900">
                 <div
-                  className="h-full rounded-full bg-orange-500/70 transition-all"
+                  className="h-full rounded-full bg-orange-500/70 transition-[width] duration-200"
                   style={{ width: `${pct}%` }}
                 />
               </div>
@@ -788,7 +788,7 @@ function CostsBreakdown({ result }: { result: SimulationResult }) {
 /* ========================================================================= */
 function ProfitabilitySection({ result }: { result: SimulationResult }) {
   return (
-    <div className="p-5 rounded-2xl border border-slate-800/80 bg-slate-900/30">
+    <div className="mg-card p-5">
       <p className="text-xs text-slate-400 uppercase font-black tracking-wider mb-4">Statistiques de rentabilité globale</p>
       <div className="grid grid-cols-3 gap-4">
         <Metric

@@ -173,7 +173,7 @@ export default function ProjectForm({ initialState, onSave, onCancel, onDraftCha
                 <button
                   type="button"
                   onClick={() => stepNum < currentStep && setCurrentStep(stepNum)}
-                  className={`w-7 h-7 rounded-full flex items-center justify-center font-mono text-xs font-bold transition-all duration-300 ${
+                  className={`w-7 h-7 rounded-full flex items-center justify-center font-mono text-xs font-bold transition-colors ${
                     stepNum === currentStep
                       ? "bg-orange-500 text-white shadow-md shadow-orange-500/20 scale-105"
                       : stepNum < currentStep
@@ -252,7 +252,7 @@ export default function ProjectForm({ initialState, onSave, onCancel, onDraftCha
         <button
           type="button"
           onClick={handleNext}
-          className="flex items-center gap-1.5 bg-orange-600 hover:bg-orange-500 active:bg-orange-700 text-white font-bold py-2.5 px-6 rounded-xl text-xs transition-all shadow-md shadow-orange-950/20"
+          className="flex items-center gap-1.5 bg-orange-600 hover:bg-orange-500 active:bg-orange-700 text-white font-bold py-2.5 px-6 rounded-xl text-xs transition-colors shadow-md shadow-orange-950/20"
           id="btn_submit_step"
         >
           {currentStep === maxSteps ? "Lancer la Simulation" : "Suivant"} <ChevronRight size={16} />
@@ -268,7 +268,7 @@ export default function ProjectForm({ initialState, onSave, onCancel, onDraftCha
 
 function Section({ title, icon, hint, children }: { title: string; icon?: React.ReactNode; hint?: string; children: React.ReactNode }) {
   return (
-    <div className="space-y-4 p-5 rounded-2xl border border-slate-800/80 bg-slate-950/30">
+    <div className="mg-card space-y-4 p-5">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-slate-900 pb-3">
         <h3 className="text-xs font-black uppercase text-slate-300 tracking-wider flex items-center gap-2">
           {icon}
@@ -1696,7 +1696,7 @@ function StepMargin({ state, setState }: StepMarginProps) {
 
       <Hint text="La marge cible est le profit brut de sécurité résiduel visé. Le moteur d'analyse rétro-calcule alors un prix de soumission rigoureux pour absorber sans peine tous les frais d'opération." />
 
-      <div className="p-5 rounded-2xl border border-slate-800 bg-slate-950/30 space-y-5">
+      <div className="mg-card p-5 space-y-5">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           
           {/* Margin Type */}
@@ -1791,7 +1791,7 @@ function StepStrategic({ state, setState }: StepStrategicProps) {
         <p className="text-xs text-slate-400">Évaluez l'importance qualitative du dossier pour forcer des décisons clés.</p>
       </div>
 
-      <div className="p-5 rounded-2xl border border-slate-800 bg-slate-950/30 space-y-6">
+      <div className="mg-card p-5 space-y-6">
         {STRATEGIC_CRITERIA.map((criterion) => {
           const currentVal = state.strategicScore[criterion.key] || 0;
           return (
@@ -1808,7 +1808,7 @@ function StepStrategic({ state, setState }: StepStrategicProps) {
                     key={v}
                     type="button"
                     onClick={() => handleScoreChange(criterion.key, v)}
-                    className={`flex-1 py-1 px-3 text-xs font-mono font-bold rounded-lg border transition-all ${
+                    className={`flex-1 py-1 px-3 text-xs font-mono font-bold rounded-lg border transition-colors ${
                       currentVal === v
                         ? "bg-orange-600/20 border-orange-500 text-orange-400 scale-[1.02] font-black"
                         : "bg-slate-950 border-slate-850 text-slate-500 hover:text-slate-300"
@@ -1887,7 +1887,7 @@ function StepProAnalysis({ state, setState }: StepProAnalysisProps) {
               step="5"
               value={proCap.currentCapacityPercent}
               onChange={(e) => updateProCapacity({ currentCapacityPercent: Number(e.target.value) })}
-              className="w-full h-2 accent-orange-500 bg-slate-900 rounded-lg cursor-pointer appearance-none animate-pulse"
+              className="w-full h-2 accent-orange-500 bg-slate-900 rounded-lg cursor-pointer appearance-none"
             />
             <div className="flex justify-between text-[10px] text-slate-500">
               <span>Sous-utilisé (&lt;50%)</span>
@@ -1969,7 +1969,7 @@ function StepProAnalysis({ state, setState }: StepProAnalysisProps) {
                 onChange={(e) => updateProCapacity({ isRecurring: e.target.checked })}
                 className="sr-only peer"
               />
-              <div className="w-9 h-5 bg-slate-800 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-slate-350 after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-orange-600" />
+              <div className="w-9 h-5 bg-slate-800 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-slate-350 after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-transform peer-checked:bg-orange-600" />
             </label>
           </div>
 

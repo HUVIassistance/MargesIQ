@@ -88,7 +88,7 @@ export default function HomeDashboard({
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-black tracking-tight text-white leading-none">
               Marges <span className="text-orange-500">IQ</span>
             </h1>
-            <div className="absolute -bottom-1 right-0 bg-slate-950/90 border border-slate-800/60 px-1.5 py-0.5 rounded-full text-slate-300 shadow-lg backdrop-blur-sm flex items-center gap-1 select-none" id="brand_badge">
+            <div className="absolute -bottom-1 right-0 bg-slate-950/90 border border-slate-800/60 px-1.5 py-0.5 rounded-full text-slate-300 shadow-lg flex items-center gap-1 select-none" id="brand_badge">
               <span className="text-[7.5px] text-slate-500 font-bold uppercase tracking-widest pl-0.5">par</span>
               <HuviLogo showText={true} size="xs" layout="horizontal" />
             </div>
@@ -104,13 +104,13 @@ export default function HomeDashboard({
         {/* Quick Card */}
         <button
           onClick={() => onNewSimulation("quick")}
-          className="group text-left bg-[#111727]/60 hover:bg-[#151c30] border border-slate-800/80 hover:border-amber-500/50 p-6 rounded-3xl space-y-4 transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-amber-500/40 shadow-xl"
+          className="group text-left mg-card mg-card-tap p-6 space-y-4 focus:outline-none focus:ring-2 focus:ring-amber-500/40"
         >
-          <div className="h-10 w-10 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center group-hover:bg-amber-500 group-hover:text-slate-950 transition-all duration-300">
+          <div className="h-10 w-10 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center group-hover:bg-amber-500 group-hover:text-slate-950 transition-colors">
             <Zap size={20} fill="currentColor" />
           </div>
           <div>
-            <h3 className="font-bold text-lg text-white group-hover:text-amber-400 transition-all duration-300 flex items-center justify-between">
+            <h3 className="font-bold text-lg text-white group-hover:text-amber-400 transition-colors flex items-center justify-between">
               Quick
               <span className="text-[10px] bg-amber-500/15 text-amber-400 font-mono py-0.5 px-2 rounded-full border border-amber-500/10">&lt; 60s</span>
             </h3>
@@ -124,13 +124,13 @@ export default function HomeDashboard({
         {/* Standard Card */}
         <button
           onClick={() => onNewSimulation("standard")}
-          className="group text-left bg-[#111727]/60 hover:bg-[#151c30] border border-slate-800/80 hover:border-blue-500/50 p-6 rounded-3xl space-y-4 transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500/40 shadow-xl"
+          className="group text-left mg-card mg-card-tap p-6 space-y-4 focus:outline-none focus:ring-2 focus:ring-blue-500/40"
         >
-          <div className="h-10 w-10 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center group-hover:bg-blue-500 group-hover:text-slate-950 transition-all duration-300">
+          <div className="h-10 w-10 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center group-hover:bg-blue-500 group-hover:text-slate-950 transition-colors">
             <Settings size={20} />
           </div>
           <div>
-            <h3 className="font-bold text-lg text-white group-hover:text-blue-400 transition-all duration-300 flex items-center justify-between">
+            <h3 className="font-bold text-lg text-white group-hover:text-blue-400 transition-colors flex items-center justify-between">
               Standard
               <span className="text-[10px] bg-blue-500/15 text-blue-400 font-mono py-0.5 px-2 rounded-full border border-blue-500/10">Recommandé</span>
             </h3>
@@ -144,13 +144,13 @@ export default function HomeDashboard({
         {/* Pro Card */}
         <button
           onClick={() => onNewSimulation("pro")}
-          className="group text-left bg-[#111727]/60 hover:bg-[#151c30] border border-slate-800/80 hover:border-[#F47B20]/50 p-6 rounded-3xl space-y-4 transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#F47B20]/40 shadow-xl"
+          className="group text-left mg-card mg-card-tap p-6 space-y-4 focus:outline-none focus:ring-2 focus:ring-[#F47B20]/40"
         >
-          <div className="h-10 w-10 rounded-2xl bg-[#F47B20]/10 text-[#F47B20] flex items-center justify-center group-hover:bg-[#F47B20] group-hover:text-slate-950 transition-all duration-300">
+          <div className="h-10 w-10 rounded-2xl bg-[#F47B20]/10 text-[#F47B20] flex items-center justify-center group-hover:bg-[#F47B20] group-hover:text-slate-950 transition-colors">
             <BarChart3 size={20} />
           </div>
           <div>
-            <h3 className="font-bold text-lg text-white group-hover:text-[#F47B20] transition-all duration-300 flex items-center justify-between">
+            <h3 className="font-bold text-lg text-white group-hover:text-[#F47B20] transition-colors flex items-center justify-between">
               Pro
               <span className="text-[10px] bg-[#F47B20]/15 text-[#F47B20] font-mono py-0.5 px-2 rounded-full border border-[#F47B20]/20">Complet</span>
             </h3>
@@ -187,7 +187,7 @@ export default function HomeDashboard({
             </p>
             <button
               onClick={() => onNewSimulation("standard")}
-              className="inline-flex items-center gap-1.5 mt-1 px-4 py-2 bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold rounded-xl transition-all shadow-md cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500/40"
+              className="inline-flex items-center gap-1.5 mt-1 px-4 py-2 bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold rounded-xl transition-colors shadow-md cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500/40"
             >
               <Plus size={14} />
               Créer une simulation
@@ -202,7 +202,7 @@ export default function HomeDashboard({
 
               return (
                 <li key={sim.id}>
-                  <div className="bg-[#111727]/60 hover:bg-[#151c30] border border-slate-800/80 hover:border-orange-500/30 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center gap-3 transition-all duration-300">
+                  <div className="mg-card mg-card-tap p-4 flex flex-col sm:flex-row sm:items-center gap-3">
                     {/* Rouvrir : clickable info block */}
                     <button
                       onClick={() => onSelectSimulation(sim.id)}
@@ -251,7 +251,7 @@ export default function HomeDashboard({
                     <div className="flex items-center gap-2 shrink-0">
                       <button
                         onClick={() => onSelectSimulation(sim.id)}
-                        className="flex items-center gap-1.5 px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold rounded-lg transition-all cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500/40"
+                        className="flex items-center gap-1.5 px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold rounded-lg transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500/40"
                       >
                         <FolderOpen size={13} />
                         Rouvrir
@@ -264,13 +264,13 @@ export default function HomeDashboard({
                               onDeleteSimulation(sim.id, e);
                               setConfirmingId(null);
                             }}
-                            className="px-3 py-1.5 bg-red-600 hover:bg-red-500 text-white text-xs font-bold rounded-lg transition-all cursor-pointer"
+                            className="px-3 py-1.5 bg-red-600 hover:bg-red-500 text-white text-xs font-bold rounded-lg transition-colors cursor-pointer"
                           >
                             Confirmer
                           </button>
                           <button
                             onClick={() => setConfirmingId(null)}
-                            className="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold rounded-lg transition-all cursor-pointer"
+                            className="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold rounded-lg transition-colors cursor-pointer"
                           >
                             Annuler
                           </button>
@@ -280,7 +280,7 @@ export default function HomeDashboard({
                           onClick={() => setConfirmingId(sim.id)}
                           aria-label={`Supprimer ${sim.projectName || "cette simulation"}`}
                           title="Supprimer"
-                          className="p-1.5 text-slate-500 hover:text-red-400 hover:bg-red-500/10 rounded-lg transition-all cursor-pointer"
+                          className="p-1.5 text-slate-500 hover:text-red-400 hover:bg-red-500/10 rounded-lg transition-colors cursor-pointer"
                         >
                           <Trash2 size={14} />
                         </button>

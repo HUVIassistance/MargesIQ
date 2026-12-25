@@ -294,13 +294,13 @@ export default function App() {
     <div className="min-h-screen bg-[#0d121f] text-slate-100 flex flex-col font-sans">
       {/* Visual Navigation Header */}
       {!isEmbed && (
-      <header className="border-b border-slate-800/80 bg-[#111727]/90 backdrop-blur-md sticky top-0 z-40 px-6 py-4 print:hidden">
+      <header className="border-b border-slate-800/80 bg-[#111727]/90 sticky top-0 z-40 px-6 py-4 print:hidden">
         <div className="max-w-6xl mx-auto flex justify-between items-center">
           <div
             onClick={() => setViewState("dashboard")}
             className="flex items-center gap-2 cursor-pointer group"
           >
-            <div className="w-8 h-8 rounded-lg bg-orange-600 flex items-center justify-center text-white font-bold group-hover:scale-105 transition-transform shadow-md">
+            <div className="w-8 h-8 rounded-lg bg-orange-600 flex items-center justify-center text-white font-bold shadow-md">
               M
             </div>
             <span className="text-lg font-black tracking-wider text-white">
@@ -310,7 +310,7 @@ export default function App() {
 
           <div className="flex items-center gap-4">
             <div className="text-xs text-slate-500 font-mono hidden sm:flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
               STABLE v1.0.0
             </div>
             <div className="border-l border-slate-800/80 pl-4 h-9 flex items-center md:scale-100 scale-90 origin-right">

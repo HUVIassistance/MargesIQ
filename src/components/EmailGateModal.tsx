@@ -221,7 +221,7 @@ export default function EmailGateModal({ mode, initialContact = {}, onConfirm, o
               <button
                 type="button"
                 onClick={onDismiss}
-                className="flex-1 px-4 py-3 bg-slate-800/80 hover:bg-slate-700 text-slate-200 text-sm font-bold rounded-xl transition-all cursor-pointer"
+                className="flex-1 px-4 py-3 bg-slate-800/80 hover:bg-slate-700 text-slate-200 text-sm font-bold rounded-xl transition-colors cursor-pointer"
               >
                 Plus tard
               </button>
@@ -229,7 +229,7 @@ export default function EmailGateModal({ mode, initialContact = {}, onConfirm, o
             <button
               type="submit"
               disabled={!allValid}
-              className="flex-1 px-4 py-3 bg-orange-600 hover:bg-orange-500 disabled:opacity-40 disabled:cursor-not-allowed text-white text-sm font-black rounded-xl transition-all shadow-md cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500/40"
+              className="flex-1 px-4 py-3 bg-orange-600 hover:bg-orange-500 disabled:opacity-40 disabled:cursor-not-allowed text-white text-sm font-black rounded-xl transition-colors shadow-md cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500/40"
             >
               {mode === "gate" ? "Commencer mon analyse" : "Continuer"}
             </button>

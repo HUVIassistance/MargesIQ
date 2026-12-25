@@ -1,0 +1,23 @@
+/* Design tokens Marges IQ — le seul endroit où les VALEURS du thème vivent.
+   Un composant lit un rôle, jamais une couleur en dur.
+
+   Préfixe `--mg-` VOLONTAIRE : Tailwind v4 définit déjà --font-sans, --font-mono,
+   --radius-*, --ease-*, --color-* dans son @theme et les réémet APRÈS ce fichier.
+   Un nom qui imite les siens serait écrasé en silence — c'est exactement ce qui a
+   fait déborder les textes de PEAK le 2026-12-25. Ici, aucun risque de collision. */
+:root {
+  --mg-background: #0d121f;
+  --mg-foreground: #f1f5f9;
+  --mg-card: rgba(17, 23, 39, 0.72);          /* surface translucide : la carte est POSÉE sur la page */
+  --mg-card-hover: rgba(21, 28, 48, 0.86);
+  --mg-border: rgba(148, 163, 184, 0.14);     /* arête en alpha : elle capte ce qui est derrière */
+  --mg-border-strong: #1e293b;
+  --mg-accent: #f47b20;
+  --mg-ring: rgba(244, 123, 32, 0.55);        /* état actif / survol */
+
+  --mg-radius-card: 16px;
+  --mg-radius-control: 12px;
+
+  --mg-duration: 150ms;                       /* au-delà de 200 ms, ça lit « mou » */
+  --mg-ease: cubic-bezier(0.2, 0.8, 0.2, 1);  /* départ franc, arrivée douce */
+}
